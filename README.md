@@ -5,7 +5,7 @@
 | App | Para quién | Qué hace |
 | --- | --- | --- |
 | **TryGo Business** | Empresas y su personal | Paquetería, envíos entre sedes, reparto con ruta y PIN de entrega, equipo y permisos, cobros y facturación. |
-| **TryGo** | Personas | Envíos enviados y recibidos, seguimiento y comprobantes. |
+| **TryGo** | Personas | Envíos enviados y recibidos, paquetes por recibir con avisos, y comprobantes. |
 
 > Este repositorio publica **solo los instaladores y la información pública** de TryGo. El código fuente no es público.
 
@@ -22,8 +22,8 @@ Portadas: <https://trygo.bemians.com> y <https://customer.bemians.com>.
 
 | App | Versión | Descarga oficial | GitHub |
 | --- | --- | --- | --- |
-| **TryGo Business** | 1.0.17 | [trygo-business.apk](https://api.bemians.com/descargas/trygo-business.apk) | [Release 1.0.17](https://github.com/xDarcyLove/Try-Go/releases/tag/business-v1.0.17) |
-| **TryGo** | 1.0.6 | [trygo.apk](https://api.bemians.com/descargas/trygo.apk) | [Release 1.0.6](https://github.com/xDarcyLove/Try-Go/releases/tag/clientes-v1.0.6) |
+| **TryGo Business** | 1.0.18 | [trygo-business.apk](https://api.bemians.com/descargas/trygo-business.apk) | [Release 1.0.18](https://github.com/xDarcyLove/Try-Go/releases/tag/business-v1.0.18) |
+| **TryGo** | 1.0.7 | [trygo.apk](https://api.bemians.com/descargas/trygo.apk) | [Release 1.0.7](https://github.com/xDarcyLove/Try-Go/releases/tag/clientes-v1.0.7) |
 
 - La **descarga oficial** siempre entrega la versión más reciente (el enlace no cambia).
 - En **[Releases](https://github.com/xDarcyLove/Try-Go/releases)** están las versiones publicadas, con sus notas y su huella SHA-256.
@@ -46,11 +46,11 @@ Compara la huella **SHA-256** del archivo con la publicada en su Release:
 
 | Archivo | SHA-256 |
 | --- | --- |
-| `TryGo-Business-1.0.17.apk` | `96c305dc3bd7ba81c78e5417da78d95c074f3f4d936c81847abf95f1181c531f` |
-| `TryGo-1.0.6.apk` | `a89b38c99b7c8c90d0b0b47f583b2a9853cf7c112df6aca59fb98a0b23baf620` |
+| `TryGo-Business-1.0.18.apk` | `395e35c92a0c112f108ee7de05f50f10d37a947bba7be88e4f6430e630d60024` |
+| `TryGo-1.0.7.apk` | `e560ea79949b7b032e44b954eed432e59dab2668c66e5020fd04f7a890d5066c` |
 
-- Windows (PowerShell): `Get-FileHash .\TryGo-Business-1.0.17.apk -Algorithm SHA256`
-- macOS: `shasum -a 256 TryGo-Business-1.0.17.apk` · Linux: `sha256sum TryGo-Business-1.0.17.apk`
+- Windows (PowerShell): `Get-FileHash .\TryGo-Business-1.0.18.apk -Algorithm SHA256`
+- macOS: `shasum -a 256 TryGo-Business-1.0.18.apk` · Linux: `sha256sum TryGo-Business-1.0.18.apk`
 
 Las dos apps están firmadas con el mismo certificado. Huella SHA-256 del certificado:
 `23:93:03:99:48:A2:54:D5:03:5B:1D:31:23:A0:60:32:85:7F:2F:5C:A7:BC:E0:17:82:87:8D:4D:C9:E1:B0:0E`
@@ -62,6 +62,7 @@ Las dos apps están firmadas con el mismo certificado. Huella SHA-256 del certif
 | Términos y condiciones | <https://trygo.bemians.com/#/terms> | <https://customer.bemians.com/#/terms> |
 | Política de privacidad | <https://trygo.bemians.com/#/privacidad> | <https://customer.bemians.com/#/privacidad> |
 | Política de cookies | <https://trygo.bemians.com/#/cookies> | <https://customer.bemians.com/#/cookies> |
+| Libro de Reclamaciones | <https://trygo.bemians.com/#/reclamaciones> | <https://customer.bemians.com/#/reclamaciones> |
 
 ## Contacto
 
