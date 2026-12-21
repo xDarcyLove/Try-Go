@@ -22,8 +22,8 @@ Portadas: <https://trygo.bemians.com> y <https://customer.bemians.com>.
 
 | App | Versión | Descarga oficial | GitHub |
 | --- | --- | --- | --- |
-| **TryGo Business** | 1.0.18 | [trygo-business.apk](https://api.bemians.com/descargas/trygo-business.apk) | [Release 1.0.18](https://github.com/xDarcyLove/Try-Go/releases/tag/business-v1.0.18) |
-| **TryGo** | 1.0.7 | [trygo.apk](https://api.bemians.com/descargas/trygo.apk) | [Release 1.0.7](https://github.com/xDarcyLove/Try-Go/releases/tag/clientes-v1.0.7) |
+| **TryGo Business** | 1.0.19 | [trygo-business.apk](https://api.bemians.com/descargas/trygo-business.apk) | [Release 1.0.19](https://github.com/xDarcyLove/Try-Go/releases/tag/business-v1.0.19) |
+| **TryGo** | 1.0.8 | [trygo.apk](https://api.bemians.com/descargas/trygo.apk) | [Release 1.0.8](https://github.com/xDarcyLove/Try-Go/releases/tag/clientes-v1.0.8) |
 
 - La **descarga oficial** siempre entrega la versión más reciente (el enlace no cambia).
 - En **[Releases](https://github.com/xDarcyLove/Try-Go/releases)** están las versiones publicadas, con sus notas y su huella SHA-256.
@@ -46,11 +46,11 @@ Compara la huella **SHA-256** del archivo con la publicada en su Release:
 
 | Archivo | SHA-256 |
 | --- | --- |
-| `TryGo-Business-1.0.18.apk` | `395e35c92a0c112f108ee7de05f50f10d37a947bba7be88e4f6430e630d60024` |
-| `TryGo-1.0.7.apk` | `e560ea79949b7b032e44b954eed432e59dab2668c66e5020fd04f7a890d5066c` |
+| `TryGo-Business-1.0.19.apk` | `e9c54003f7fe2018f3cdb5ca40378d796349d58bd8439b531acb4312668d9ca5` |
+| `TryGo-1.0.8.apk` | `2dc549258d9ff8265bc77949c30bb74fbdb6576eefc1f54b666189781072b67b` |
 
-- Windows (PowerShell): `Get-FileHash .\TryGo-Business-1.0.18.apk -Algorithm SHA256`
-- macOS: `shasum -a 256 TryGo-Business-1.0.18.apk` · Linux: `sha256sum TryGo-Business-1.0.18.apk`
+- Windows (PowerShell): `Get-FileHash .\TryGo-Business-1.0.19.apk -Algorithm SHA256`
+- macOS: `shasum -a 256 TryGo-Business-1.0.19.apk` · Linux: `sha256sum TryGo-Business-1.0.19.apk`
 
 Las dos apps están firmadas con el mismo certificado. Huella SHA-256 del certificado:
 `23:93:03:99:48:A2:54:D5:03:5B:1D:31:23:A0:60:32:85:7F:2F:5C:A7:BC:E0:17:82:87:8D:4D:C9:E1:B0:0E`
