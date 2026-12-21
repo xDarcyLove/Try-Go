@@ -22,13 +22,13 @@ Portadas: <https://trygo.bemians.com> y <https://customer.bemians.com>.
 
 | App | Versión | Descarga oficial | GitHub |
 | --- | --- | --- | --- |
-| **TryGo Business** | 1.0.19 | [trygo-business.apk](https://api.bemians.com/descargas/trygo-business.apk) | [Release 1.0.19](https://github.com/xDarcyLove/Try-Go/releases/tag/business-v1.0.19) |
-| **TryGo** | 1.0.8 | [trygo.apk](https://api.bemians.com/descargas/trygo.apk) | [Release 1.0.8](https://github.com/xDarcyLove/Try-Go/releases/tag/clientes-v1.0.8) |
+| **TryGo Business** | 1.0.20 | [trygo-business.apk](https://api.bemians.com/descargas/trygo-business.apk) | [Release 1.0.20](https://github.com/xDarcyLove/Try-Go/releases/tag/business-v1.0.20) |
+| **TryGo** | 1.0.9 | [trygo.apk](https://api.bemians.com/descargas/trygo.apk) | [Release 1.0.9](https://github.com/xDarcyLove/Try-Go/releases/tag/clientes-v1.0.9) |
 
 - La **descarga oficial** siempre entrega la versión más reciente (el enlace no cambia).
 - En **[Releases](https://github.com/xDarcyLove/Try-Go/releases)** están las versiones publicadas, con sus notas y su huella SHA-256.
 - Requisito: **Android 7.0 o superior**.
-- TryGo Business **1.0.16 es la versión mínima**: las anteriores ya no se conectan y la app pide actualizar.
+- Versiones mínimas: **TryGo Business 1.0.17** y **TryGo 1.0.7**. Las anteriores ya no se conectan y la app pide actualizar.
 
 ## Instalar o actualizar
 
@@ -46,11 +46,11 @@ Compara la huella **SHA-256** del archivo con la publicada en su Release:
 
 | Archivo | SHA-256 |
 | --- | --- |
-| `TryGo-Business-1.0.19.apk` | `e9c54003f7fe2018f3cdb5ca40378d796349d58bd8439b531acb4312668d9ca5` |
-| `TryGo-1.0.8.apk` | `2dc549258d9ff8265bc77949c30bb74fbdb6576eefc1f54b666189781072b67b` |
+| `TryGo-Business-1.0.20.apk` | `0adc068646792a6a53d0cc9188f47d198dbdd0361c43d69112766ae71296fa21` |
+| `TryGo-1.0.9.apk` | `b6cf10e96fc43400e1efba90548ec5f571f3862df4782016c5d5a46b84c8b968` |
 
-- Windows (PowerShell): `Get-FileHash .\TryGo-Business-1.0.19.apk -Algorithm SHA256`
-- macOS: `shasum -a 256 TryGo-Business-1.0.19.apk` · Linux: `sha256sum TryGo-Business-1.0.19.apk`
+- Windows (PowerShell): `Get-FileHash .\TryGo-Business-1.0.20.apk -Algorithm SHA256`
+- macOS: `shasum -a 256 TryGo-Business-1.0.20.apk` · Linux: `sha256sum TryGo-Business-1.0.20.apk`
 
 Las dos apps están firmadas con el mismo certificado. Huella SHA-256 del certificado:
 `23:93:03:99:48:A2:54:D5:03:5B:1D:31:23:A0:60:32:85:7F:2F:5C:A7:BC:E0:17:82:87:8D:4D:C9:E1:B0:0E`
